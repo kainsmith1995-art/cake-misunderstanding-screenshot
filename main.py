@@ -85,6 +85,7 @@ def text(canvas, x, y, value, color=(245, 245, 248), scale=4):
 
 
 def make_image():
+    # Keep the capture legible at phone size: the misunderstanding is the joke.
     bg = (18, 19, 24)
     canvas = [[bg for _ in range(W)] for _ in range(H)]
     rect(canvas, 0, 0, W, 38, (10, 11, 14))
